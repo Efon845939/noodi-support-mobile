@@ -1,0 +1,3 @@
+[submodule "noodi-support"]
+	path = noodi-support
+	url = https://github.com/Efon845939/noodi-support.git
