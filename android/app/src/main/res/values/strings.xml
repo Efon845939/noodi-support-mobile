@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Noodi Support</string>
+    <string name="title_activity_main">Noodi Support</string>
+    <string name="package_name">com.efon.noodisupport</string>
+    <string name="custom_url_scheme">com.efon.noodisupport</string>
+</resources>
